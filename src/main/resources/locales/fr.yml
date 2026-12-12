@@ -1,81 +1,80 @@
 ---
 bank:
   admin:
-    description: commande admin pour la banque de l'île
+    description: commande admin de la banque d'île
     give:
       parameters: "<joueur> <montant>"
-      description: ajouter un montant au compte de l'île du joueur
-      success: "<green> Succès! Le solde bancaire de l'île de [name] est désormais de [number]."
+      description: ajoute un montant au compte de l'île du joueur
+      success: "<green> C'est fait ! Le solde bancaire de l'île de [name] est maintenant de [number]."
     take:
       parameters: "<joueur> <montant>"
-      description: prendre le montant du compte de l'île du joueur
+      description: retire un montant du compte de l'île du joueur
     balance:
       parameters: "<joueur>"
-      description: voir le solde du compte de l'île du joueur
+      description: affiche le solde du compte de l'île du joueur
     set:
       parameters: "<joueur> <montant>"
-      description: définir le montant sur le compte de l'île du joueur
-      success: "<green> compte de [name] défini sur [number]."
+      description: fixe le montant du compte de l'île du joueur
+      success: "<green> Compte de [name] fixé à [number]."
     statement:
       parameters: "<joueur>"
-      description: voir le relevé bancaire de l'île pour le joueur
+      description: affiche le relevé bancaire de l'île du joueur
   balance:
-    description: affiche le solde bancaire de votre île
-    island-balance: "<green> solde bancaire de l'île est [number]."
+    description: affiche le solde bancaire de ton île
+    island-balance: "<green> Le solde bancaire de l'île est de [number]."
   baltop:
-    description: afficher les classements d'équilibre
-    description-syntax: "<light_purple>[number]"
-    highest: Trier par le plus élevé
-    lowest: Trier par le plus bas
+    description: affiche le classement des soldes
+    description-syntax: "<light_purple> [number]"
+    highest: Trier du plus élevé au plus bas
+    lowest: Trier du plus bas au plus élevé
     name-syntax: "<light_purple> [name]"
-    title: Principaux soldes
+    title: Meilleurs soldes
   deposit:
-    description: déposer le montant sur votre compte insulaire
+    description: dépose un montant sur le compte de ton île
     parameters: "<montant>"
-    success: "<green> Succès! Le nouveau solde bancaire de votre île est de [number]."
+    success: "<green> C'est fait ! Le nouveau solde bancaire de ton île est de [number]."
     alert: "<green> [name] a déposé [number] à la banque de l'île."
   errors:
-    bank-error: "<red> Erreur lors du chargement des informations du compte bancaire
-      - veuillez réessayer plus tard"
-    low-balance: "<red> Le solde bancaire de votre île n'est pas assez élevé!"
-    too-low: "<red> L'équilibre de l'île est trop faible."
+    bank-error: "<red> Erreur lors du chargement du compte bancaire - réessaie plus tard"
+    low-balance: "<red> Le solde bancaire de ton île n'est pas assez élevé !"
+    too-low: "<red> Le solde de l'île est trop bas."
     must-be-a-number: "<red> Le montant doit être un nombre"
-    no-rank: "<red> Votre rang n'est pas assez élevé pour utiliser la banque."
-    too-much: "<red> Vous n'avez pas ce montant à déposer."
+    no-rank: "<red> Ton rang n'est pas assez élevé pour utiliser la banque."
+    too-much: "<red> Tu n'as pas ce montant à déposer."
     value-must-be-positive: "<red> Le montant doit être positif."
     scientific: "<red> La notation scientifique n'est pas prise en charge."
-    too-long: "<red> La valeur doit être inférieure à 10 chiffres"
+    too-long: "<red> La valeur doit faire moins de 10 chiffres"
   statement:
     balance:
-      name: "<blue> Le solde :"
+      name: "<blue> Solde :"
       description: "<gold> [number]"
     deposit: Dépôt
-    description: montrer l'histoire de votre banque insulaire
-    give: Admin Donner
-    interest: Intérêt
-    latest: Trier par plus récent
-    oldest: Trier par plus ancien
-    set: Admin Valeur Définir
+    description: affiche l'historique de la banque de ton île
+    give: Ajout par un admin
+    interest: Intérêts
+    latest: Trier du plus récent
+    oldest: Trier du plus ancien
+    set: Montant fixé par un admin
     syntax: |
       <blue> [date]
       <blue> [time]
       <gray> [name]
       <gold> [number]
-    take: Admin Prend
+    take: Retrait par un admin
     title: Historique du compte
     unknown: Type inconnu
     withdrawal: Retrait
   user:
-    description: commande de banque d'île
+    description: commande de la banque d'île
   withdraw:
-    description: retirer le montant de votre compte insulaire
+    description: retire un montant du compte de ton île
     parameters: "<montant>"
-    success: "<green> Succès! Le nouveau solde bancaire de votre île est de [number]."
+    success: "<green> C'est fait ! Le nouveau solde bancaire de ton île est de [number]."
     alert: "<green> [name] a retiré [number] de la banque de l'île."
 protection:
   flags:
     BANK_ACCESS:
       description: |-
-        <white> Autoriser l'accès à
-        <white> la rive de l'île
+        <white> Autorise l'accès à
+        <white> la banque de l'île
       name: Accès à la banque de l'île
